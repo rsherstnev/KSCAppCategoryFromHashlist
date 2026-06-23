@@ -1,0 +1,48 @@
+# Python — bytecode / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Python — distribution / packaging
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Python — virtual environments
+.venv/
+venv/
+ENV/
+
+# Python — test / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Python — type checkers / linters
+.mypy_cache/
+.ruff_cache/
+
+# Go — binaries
+*.exe
+*.exe~
+*.test
+*.out
+
+# Go — vendor (if used)
+vendor/
+
+# Environment variables
+.env
+.env.*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
